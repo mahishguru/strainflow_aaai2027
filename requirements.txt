@@ -1,0 +1,13 @@
+# Install PyTorch first, matching your CUDA version, e.g.
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+# Versions below are the tested ones.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.9
+pillow==12.3.0
+pyvista==0.48.4      # 3D figure renders only
+pytest
+# ShapeNet-Car preprocessing only (scripts/R_E11_prep_cars.py):
+# scikit-learn
+# vtk

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "StrainFlow"
+type: software
+license: MIT
+authors:
+  - family-names: Guru
+    given-names: Mahish K.
+  - family-names: Heinzel
+    given-names: Christine
+  - family-names: Bock
+    given-names: Frederic E.
+  - family-names: Rouine
+    given-names: Ayoub
+  - family-names: Aydin
+    given-names: Roland
+  - family-names: Ben Khalifa
+    given-names: Noomane
+preferred-citation:
+  type: conference-paper
+  title: "StrainFlow: Anchored Residual Rectified Flows on Structured Generative Latents for 3D Physics Surrogates"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
+  authors:
+    - family-names: Guru
+      given-names: Mahish K.
+    - family-names: Heinzel
+      given-names: Christine
+    - family-names: Bock
+      given-names: Frederic E.
+    - family-names: Rouine
+      given-names: Ayoub
+    - family-names: Aydin
+      given-names: Roland
+    - family-names: Ben Khalifa
+      given-names: Noomane

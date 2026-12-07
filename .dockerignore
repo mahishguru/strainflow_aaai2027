@@ -1,0 +1,6 @@
+/data/
+/runs/
+/results/
+/figs/
+.git/
+**/__pycache__/

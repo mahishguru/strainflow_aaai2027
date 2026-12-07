@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strainflow"
+version = "1.0.0"
+description = "StrainFlow: anchored residual rectified flows on structured generative latents for 3D physics surrogates (AAAI-27)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5", "numpy", "pandas", "scipy", "matplotlib", "pillow"]
+
+[project.optional-dependencies]
+figures = ["pyvista"]
+cars = ["scikit-learn", "vtk"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["strainflow*"]
+
+[tool.setuptools.package-data]
+"strainflow.data" = ["assets/*.npz"]
