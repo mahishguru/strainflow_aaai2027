@@ -44,7 +44,7 @@ the operator works directly on these latent tokens:
 ## Data
 
 The released data archive (`strainflow_aaai2027_data.zip`, attached to the
-[GitHub release](../../releases)) contains what the paper promises: the
+[GitHub release v1.0](https://github.com/mahishguru/strainflow_aaai2027/releases/tag/v1.0)) contains what the paper promises: the
 **cached structured latents** of all tool geometries and the **splits**.
 
 ```
